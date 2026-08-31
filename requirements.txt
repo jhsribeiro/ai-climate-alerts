@@ -1,0 +1,9 @@
+langgraph>=0.0.26
+langchain-core
+langchain-google-genai
+requests
+pydantic
+streamlit
+folium
+streamlit-folium
+python-dotenv

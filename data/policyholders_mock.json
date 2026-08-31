@@ -1,0 +1,62 @@
+[
+    {
+        "id": "1",
+        "nome": "João Silva",
+        "email": "joao.silva@exemplo.com",
+        "telefone": "+5511999999991",
+        "cidade": "São Paulo",
+        "estado": "SP",
+        "lat": -23.55052,
+        "lon": -46.633308,
+        "tipo_seguro": "Automóvel",
+        "canal_preferencial": "whatsapp"
+    },
+    {
+        "id": "2",
+        "nome": "Maria Santos",
+        "email": "maria.santos@exemplo.com",
+        "telefone": "+5511999999992",
+        "cidade": "Campinas",
+        "estado": "SP",
+        "lat": -22.909938,
+        "lon": -47.062633,
+        "tipo_seguro": "Residencial",
+        "canal_preferencial": "sms"
+    },
+    {
+        "id": "3",
+        "nome": "Carlos Oliveira",
+        "email": "carlos.oliveira@exemplo.com",
+        "telefone": "+5511999999993",
+        "cidade": "Ribeirão Preto",
+        "estado": "SP",
+        "lat": -21.1767,
+        "lon": -47.8208,
+        "tipo_seguro": "Agrícola",
+        "canal_preferencial": "email"
+    },
+    {
+        "id": "4",
+        "nome": "Ana Pereira",
+        "email": "ana.pereira@exemplo.com",
+        "telefone": "+5511999999994",
+        "cidade": "Santos",
+        "estado": "SP",
+        "lat": -23.9618,
+        "lon": -46.3322,
+        "tipo_seguro": "Empresarial",
+        "canal_preferencial": "whatsapp"
+    },
+    {
+        "id": "5",
+        "nome": "Luiz Costa",
+        "email": "luiz.costa@exemplo.com",
+        "telefone": "+5511999999995",
+        "cidade": "Belo Horizonte",
+        "estado": "MG",
+        "lat": -19.916681,
+        "lon": -43.934493,
+        "tipo_seguro": "Automóvel",
+        "canal_preferencial": "sms"
+    }
+]
